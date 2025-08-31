@@ -36,4 +36,5 @@ The Blinkit Sales Dashboard is an advanced analytics tool built with Power BI to
 
 ## Contact
 
-For any inquiries or feedback, please contact(mailto:sharmarohits814@gmail.com).
+For any inquiries or feedback, please contact(mailto:parthkhillareiiitb@gmail.com).
+
